@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
-import hero from "@/assets/hero.png.asset.json";
-import rooms from "@/assets/rooms.png.asset.json";
-import bucket from "@/assets/bucket.png.asset.json";
-import seal from "@/assets/seal.png.asset.json";
+import hero from "@/assets/hero-hd.jpg";
+import rooms from "@/assets/rooms-hd.jpg";
+import bucket from "@/assets/bucket-hd.jpg";
+import seal from "@/assets/seal-hd.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [{ title: "Rainha da Casa — Tenha a casa sempre em ordem" }, { name: "description", content: "Método simples e prático para manter a casa limpa e organizada." }] }),
@@ -37,7 +37,7 @@ function Index() {
             <Quiz className="mt-6 px-10 py-4 text-xl" />
             <p className="mt-3 text-sm">🔒 100% seguro e gratuito</p>
           </div>
-          <img src={hero.url} alt="Mulher sorridente com produto de limpeza" className="w-full rounded-xl" />
+          <img src={hero} alt="Mulher sorridente com produto de limpeza" className="w-full rounded-xl" />
         </div>
       </section>
 
@@ -58,7 +58,7 @@ function Index() {
           <ul className="mt-4 space-y-1 font-medium">{["Rotinas diárias e semanais","Dicas práticas de organização","Estratégias de limpeza inteligente"].map(t => <li key={t}><span className="text-primary">✔</span> {t}</li>)}</ul>
           <Quiz className="mt-6 px-10 py-3 text-lg" />
         </div>
-        <img src={rooms.url} alt="Ambientes organizados" className="w-full" />
+        <img src={rooms} alt="Ambientes organizados" className="w-full" />
       </section>
 
       <section id="depoimentos" className="bg-secondary px-4 py-10">
@@ -77,13 +77,13 @@ function Index() {
           <ul className="mt-3 space-y-1 text-sm">{["Planos de limpeza por ambiente","Rotina semanal personalizada","Dicas de organização inteligente","Suporte e atualizações contínuas"].map(t => <li key={t}><span className="text-primary">✔</span> {t}</li>)}</ul>
           <Quiz className="mt-5 px-8 py-2" />
         </div>
-        <img src={bucket.url} alt="Balde com produtos de limpeza" className="mx-auto w-64" />
+        <img src={bucket} alt="Balde com produtos de limpeza" className="mx-auto w-72 rounded-2xl" />
         <p className="rotate-[-6deg] text-center font-serif text-2xl italic text-[oklch(0.35_0.12_350)]">Sua casa organizada,<br />sua vida mais feliz! ♡</p>
       </section>
 
       <section id="garantia" className="mx-auto max-w-6xl px-4">
         <div className="flex flex-col items-center gap-6 rounded-2xl bg-[oklch(0.3_0.1_350)] p-6 text-primary-foreground md:flex-row">
-          <img src={seal.url} alt="Selo garantia 7 dias" className="w-28" />
+          <img src={seal} alt="Selo garantia 7 dias" className="w-32" />
           <div className="flex-1"><h3 className="text-2xl font-bold">Garantia de 7 dias</h3><p className="text-sm">Não está satisfeita? Sem problemas! Você pode solicitar seu dinheiro de volta em até 7 dias após a compra, sem burocracia e sem perguntas.</p></div>
           <p className="rotate-[-6deg] font-serif text-xl italic text-yellow-400">Compra segura<br />e sem riscos!</p>
         </div>
